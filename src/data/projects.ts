@@ -2,6 +2,29 @@ import type { Project } from "../types";
 
 export const PROJECTS: Project[] = [
   {
+    id: "foretell",
+    title: "Foretell",
+    stack: "Next.js · Prisma · NeonDB · Auth.js · Zod",
+    image: "/foretell.png",
+    links: [
+      {
+        label: "https://foretell-lac.vercel.app ↗",
+        href: "https://foretell-lac.vercel.app",
+      },
+      {
+        label: "source ↗",
+        href: "https://github.com/shubham02022002/Foretell",
+      },
+    ],
+    points: [
+      "Built a full-stack prediction-market exchange with a custom binary order-book engine — price-time priority, partial fills, maker/taker pricing, YES/NO pair minting and merging, escrowed credits and shares, and self-trade prevention.",
+      "Implemented the backend with Next.js 16 route handlers, Prisma 7 and PostgreSQL (Neon), Auth.js JWT sessions, Zod validation, bcrypt auth, and row-locked, idempotent order transactions.",
+      "Shipped a trading UI with a hand-rolled SVG candlestick/line chart, live order-book ladder, trade tape, limit/market ticket, and five-second polling — no charting, WebSocket, or realtime libraries.",
+      "Tracked positions, cost basis, reserved escrow, realized/unrealized P&L, open orders, and an append-only credit ledger, with an admin console for resolving, voiding, and closing markets.",
+      "Deployed on Vercel + Neon with Prisma generation in the build, a daily Vercel cron fallback, and a GitHub Actions five-minute scheduler for Hobby deployments.",
+    ],
+  },
+  {
     id: "forge",
     title: "Forge Studio",
     stack: "Next.js · Express · Prisma",
@@ -43,20 +66,20 @@ export const PROJECTS: Project[] = [
       "Developing a cross-platform mobile client in React Native and migrating the codebase to TypeScript.",
     ],
   },
-  {
-    id: "mirromind",
-    title: "MirroMind",
-    stack: "React Native · REST · STT / TTS",
-    image: "/mirrorMind.png",
-    links: [],
-    points: [
-      "Developing a voice-enabled system to create a context-aware digital replica using historical conversation data.",
-      "Building a cross-platform mobile app using React Native.",
-      "Designed and implemented backend services & RESTful APIs for storing and retrieving conversational context.",
-      "Engineered context persistence and retrieval logic to enable personalized, real-time responses.",
-      "Integrated speech-to-text and text-to-speech pipelines for seamless voice interaction.",
-    ],
-  },
+  // {
+  //   id: "mirromind",
+  //   title: "MirroMind",
+  //   stack: "React Native · REST · STT / TTS",
+  //   image: "/mirrorMind.png",
+  //   links: [],
+  //   points: [
+  //     "Developing a voice-enabled system to create a context-aware digital replica using historical conversation data.",
+  //     "Building a cross-platform mobile app using React Native.",
+  //     "Designed and implemented backend services & RESTful APIs for storing and retrieving conversational context.",
+  //     "Engineered context persistence and retrieval logic to enable personalized, real-time responses.",
+  //     "Integrated speech-to-text and text-to-speech pipelines for seamless voice interaction.",
+  //   ],
+  // },
   {
     id: "maxHome",
     title: "MaxHome",
